@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">RESQNET</string>
+    <string name="google_web_client_id">577424087359-7il8ndg1r7eb2gt4iegddajvat587s4c.apps.googleusercontent.com</string>
+    <string name="openweather_api_key">7ae3bea9825e0a17c51ae2724b8a421e</string>
+</resources>
